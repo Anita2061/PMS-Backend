@@ -1,0 +1,10 @@
+django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+pymongo
+python-dotenv
+bcrypt
+PyJWT
+gunicorn
+
